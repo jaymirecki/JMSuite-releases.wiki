@@ -3,9 +3,9 @@
 This repository houses a collection of helpful C# libraries, available in individual modules or combinations.
 ## Modules
 * Full Suite
-* Collections.Dictionary
-* Collections.Graph
-* Testing
+* [Collections.JDictionary](https://github.com/jaymirecki/JMSuite-releases/wiki/Collections.JDictionary)
+* [Collections.JGraph](https://github.com/jaymirecki/JMSuite-releases/wiki/Collections.JGraph)
+* [Testing](https://github.com/jaymirecki/JMSuite-releases/wiki/Testing)
 ## How to interact with the project
 ### Getting Started
 To compile your code with our libraries:
