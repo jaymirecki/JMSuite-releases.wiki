@@ -113,7 +113,7 @@ Parameters: T start,
 Returns: bool<br>
 Finds all the vertices reachable from the provided start value, and includes the distance of each vertex from the start vertex. Returns true if the start value is in the graph, returns false otherwise.
 
-<b>TryConnectedVertices(T start, out Dictionary\<T, int\> connectedVertices, Func\<T, bool\> predicate)</b><br>
+<b>TryReachableVertices(T start, out Dictionary\<T, int\> connectedVertices, Func\<T, bool\> predicate)</b><br>
 Parameters: T start,
             out Dictionary\<T, int\> connectedVertices,
             Func\<T, bool\> predicate<br>
